@@ -52,7 +52,14 @@ variables of type char can be assigned with ints and vice versa:
     x = c;
     c = y;
 
+There is still the **array** type. An array is always a array of another **type**
 
+    int[] arrayOfIntegers;
+    float[] arrayOfFloats;
+    int[][] arrayOfArrayOfIntegers;
+
+
+Go to the arrays section for more information.
 
 
 
