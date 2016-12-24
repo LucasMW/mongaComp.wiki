@@ -28,13 +28,16 @@ cd mongaComp
 make
 make test
 If all tests were ok, it should be ok
+
 *** 
+
 Set mongaComp in your shell
 and test it.
 
 
+
     void main() {
-      @"Hello World!\n";
+       @"Hello World!\n";
     }
 
 $ mongaC hello.monga
