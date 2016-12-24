@@ -38,6 +38,21 @@ wrong:
      return x+1;
     }
 
+variables are assigned with values of their type:
+
+    int x;
+    float y;
+    x = 5+x;
+    y = 2.0;
+
+variables of type char can be assigned with ints and vice versa:
+
+    int x,y;
+    char c;
+    x = c;
+    c = y;
+
+
 
 
 
