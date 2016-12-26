@@ -23,10 +23,15 @@ Requirements to Build:
  * flex
  * bison
  * bash
-git clone https://github.com/LucasMW/mongaComp/
-cd mongaComp
-make
-make test
+
+$ git clone https://github.com/LucasMW/mongaComp/
+
+$ cd mongaComp
+
+$ make
+
+$ make test
+
 If all tests were ok, it should be ok
 
 *** 
