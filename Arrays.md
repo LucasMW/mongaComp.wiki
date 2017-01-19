@@ -22,11 +22,25 @@ Arrays are accessed using an int typed index
 
 However accessing an initialized array area (out of bounds area)
 will result in undefined behavior (probably crashing the program)
+
 Wrong:
 
      fArray[9];
      vectorOfInts[-1];
 
+Arrays of arrays must be initialized each row, through a loop.
+
+Here is an example:
+
+     char[][] charMatrix;
+     charMatrix = new char[][10];
+     int i;
+     i=0;
+     while(i<10) {
+      charMatrix[i] = new char[10];
+     }
+
+This creates a 10x10 char matrix ready to be used
 
 
 
