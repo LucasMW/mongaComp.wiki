@@ -13,6 +13,8 @@ MongaComp Requires clang or another llvm compiler.
 get MongaComp
 
 * Download MongaComp
+
+See [Releases section](https://github.com/LucasMW/mongaComp/releases) for more information
  
 or
 
