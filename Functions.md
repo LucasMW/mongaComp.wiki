@@ -48,9 +48,10 @@ The return must contain the expression that contains the result of its execution
 
 ##Calling functions
 
-   name(arguments);
+  name(arguments);
 
 it will result in an expression which contains the result of the function
+
     result = arraySum(array,limit);
     
     @"The opposite of "; @a; " is "; @opposite(a);
