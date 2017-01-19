@@ -59,7 +59,7 @@ There is still the **array** type. An array is always a array of another **type*
     int[][] arrayOfArrayOfIntegers;
 
 
-Go to the arrays section for more information.
+Go to the [arrays section](https://github.com/LucasMW/mongaComp/wiki/Arrays)  for more information.
 
 
 
