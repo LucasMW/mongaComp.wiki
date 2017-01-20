@@ -27,11 +27,11 @@ In C this function its something like this
         return fileString;
     }
 
-However for C functions to be used in monga, these functions must be able to be declared in monga
+However, in order to be used in monga, these C functions must be able to be declared in monga
 
-some notable examples that can't be used are printf() and scanf() due to their elipse
+Anything that uses _void*_ , _structured types_ or _elipses_ cannot be declared in monga. 
 
-anything with void* can't, also.
+Some notable examples are **printf()**, **scanf()**, **fprintf()** and **fscanf()**.
 
 Note that you will need clang to compile C functions to LLVM to use this feature, since MongaComp isn't a C compiler.
 
