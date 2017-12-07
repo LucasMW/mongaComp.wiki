@@ -3,30 +3,28 @@ First you may set the environment:
 
 
 ***
-get Clang
+Get a brainfuck interpreter
+Headache requires a brainfuck interpreter. A custom brainfuck interpreter is bundled with HAC, but you can get any 8 bit interpreter to run the output code.
 
-MongaComp Requires clang or another llvm compiler.
-
-(Such as llc)
 
 ***
-get MongaComp
+Get HAC (HeadAche Compiler).
 
-* Download MongaComp
+* Download HAC
 
-See [Releases section](https://github.com/LucasMW/mongaComp/releases) for more information
+See [Releases section](https://github.com/LucasMW/Headache/releases) for more information
  
 or
 
-* Clone and Build MongaComp
+* Clone and Build Headache
 
 
-See [Building MongaComp](Building-mongaComp) for more details
+See [Building Headache](Building-Headache) for more details
 
 
 *** 
 
-Set mongaComp in your shell
+Set hac in your shell
 and test it.
 
 
@@ -35,15 +33,15 @@ and test it.
        @"Hello World!\n";
     }
 
-$ mongaC hello.monga
+$ hac hello.ha
 
-$./a.out
+$./bfi ./a.out
 
 Hello World!
 
 $
 
-If those were your results everything is working
+If those were your results everything should be working
 
 
 
