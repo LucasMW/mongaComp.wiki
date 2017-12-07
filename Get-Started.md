@@ -4,7 +4,10 @@ First you may set the environment:
 
 ***
 Get a brainfuck interpreter
-Headache requires a brainfuck interpreter. A custom brainfuck interpreter is bundled with HAC, but you can get any 8 bit interpreter to run the output code.
+
+Headache requires a brainfuck interpreter. 
+
+A custom brainfuck interpreter is bundled with HAC, but you can get any 8 bit interpreter to run the output code.
 
 
 ***
@@ -35,7 +38,7 @@ and test it.
 
 $ hac hello.ha
 
-$./bfi ./a.out
+$./bfi a.bf
 
 Hello World!
 
