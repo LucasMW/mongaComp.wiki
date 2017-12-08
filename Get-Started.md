@@ -1,51 +1,42 @@
-## Get Started
+##Get Started
 First you may set the environment:
 
+***
+get Clang
+
+MongaComp Requires clang or another llvm compiler.
+
+(Such as llc)
 
 ***
-Get a brainfuck interpreter
+get MongaComp
 
-Headache requires a brainfuck interpreter. 
-
-A custom brainfuck interpreter is bundled with HAC, but you can get any 8 bit interpreter to run the output code.
+* Download MongaComp
 
 
-***
-Get HAC (HeadAche Compiler).
+See [Releases section](https://github.com/LucasMW/mongaComp/releases) section for more information
 
-* Download HAC
-
-See [Releases section](https://github.com/LucasMW/Headache/releases) for more information
- 
 or
 
-* Clone and Build Headache
+* Clone and Build MongaComp
 
 
-See [Building Headache](Building-Headache) for more details
+See [Building MongaComp](Building-MongaComp) for more details.
 
+***
 
-*** 
-
-Set hac in your shell
-and test it.
-
-
+Set mongaComp in your shell and test it.
 
     void main() {
        @"Hello World!\n";
     }
 
-$ hac hello.ha
+$ mongaC hello.monga
 
-$./bfi a.bf
+$./a.out
 
 Hello World!
 
 $
 
-If those were your results everything should be working
-
-
-
-
+If those were your results everything is working
